@@ -194,7 +194,7 @@ GitHub also displays these digests beside the release assets.
 
 ## Security and privacy
 
-The release does not contain a game ISO, PS2 BIOS, memory card, save, Gran Turismo account, password, ZeroTier Network ID, support archive, gameplay log, Windows user name, personal path, or private release signing key.
+The release does not contain a game ISO, PS2 BIOS, memory card, save, Gran Turismo account, password, ZeroTier Network ID, support archive, or gameplay log.
 
 The installer imports your own ISO and BIOS locally. Those files stay on your computer. Closing the launcher and PCSX2 stops the local online services started for that session.
 
