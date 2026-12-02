@@ -8,6 +8,8 @@ Made it to play GT4 with a Bulgarian friend hence the name, had some fun & hope 
 
 There is also a read me explaining exactly how it works so you can recreate this yourself if you want to.
 
+Youtube Setup Tutorial: https://youtu.be/JQSqEvV6HB0?si=7U-J7D5RhuWAAZod
+
 ## What you need
 
 1. A 64 bit Windows 11 computer
