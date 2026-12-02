@@ -89,14 +89,15 @@ The host must enter GT Online before the joining players. This order is importan
 3. Choose the same connection type that everyone will use
 4. Select **Host Match**
 5. Create an invite and copy the complete invite text
-6. Send the invite to the other player through a method you trust
-7. Launch the host game
+6. Send the invite to the other players
+7. Launch the hosts game
 8. Wait 15-30 Seconds for the game to connect & launch
 8. Open **Online** inside Gran Turismo 4
-9. Register a new Gran Turismo account if this server does not already have your account
-10. Log in and wait at the GT Online menu
-11. Tell the joining player to continue only after the host is fully logged in
-12. Create or enter the race room and wait for the other player
+9. create network configuration, only enter a name, click ok, then connect with that network configuration
+10. Register a new Gran Turismo account (Saves locally in the launcher)
+11. Log in and wait at the GT Online menu
+12. Tell the joining player to continue only after the host is fully logged in
+13. Create or enter the race room and wait for the other player
 
 The Gran Turismo account is stored by that host installation. Do not use the same account at the same time on two computers.
 
