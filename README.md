@@ -93,7 +93,7 @@ The host must enter GT Online before the joining players. This order is importan
 7. Launch the hosts game
 8. Wait 15-30 Seconds for the game to connect & launch
 8. Open **Online** inside Gran Turismo 4
-9. create network configuration, only enter a name, click ok, then connect with that network configuration
+9. Create network configuration, only enter a name, click ok, then connect with that network configuration
 10. Register a new Gran Turismo account (Saves locally in the launcher)
 11. Log in and wait at the GT Online menu
 12. Tell the joining player to continue only after the host is fully logged in
