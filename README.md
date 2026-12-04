@@ -45,7 +45,7 @@ Use the original confirmed release if every computer uses Windows 11:
 
 Use the compatibility release if any computer uses Windows 10. This version also works on Windows 11:
 
-[Download the Windows 10 and Windows 11 installer ZIP](https://github.com/grapefi/gt4-multiplayer/releases/download/v0.18.30-win10-win11/Gran.Turismo.Bulgaria.Open.Source.Online.Beta.v0.18.30.Windows.10.and.11.zip)
+[Download the Windows 10/11 installer ZIP](https://github.com/grapefi/gt4-multiplayer/releases/download/v0.18.30-win10-win11/Gran.Turismo.Bulgaria.Open.Source.Online.Beta.v0.18.30.Windows.10.and.11.zip)
 
 -
 
