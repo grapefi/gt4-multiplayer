@@ -12,7 +12,7 @@ Youtube Setup Tutorial: https://youtu.be/JQSqEvV6HB0?si=7U-J7D5RhuWAAZod
 
 ## What you need
 
-1. A 64 bit Windows 11 computer
+1. A 64 bit Windows 10 or Windows 11 computer
 2. Your own legally dumped Gran Turismo 4 USA Online Beta ISO
 3. Your own PlayStation 2 BIOS BIN file
 4. A controller connected before starting the game
@@ -29,16 +29,28 @@ For two computers on the same trusted home router you can use Local Router LAN a
 
 ## Download
 
-Open the [latest release](https://github.com/grapefi/gt4-multiplayer/releases/latest) and download this file:
+Choose the version that matches the computers you will use. Every player in the same session must install the same version.
 
-**Gran.Turismo.Bulgaria.Open.Source.Online.Beta.v0.18.30.zip**
+### Windows 11 only
 
-The separate source archive is only needed if you want to inspect or build the project yourself.
+Use the original confirmed release if every computer uses Windows 11:
+
+[Download GT4 Multiplayer v0.18.30 for Windows 11](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30)
+
+### Windows 10 and Windows 11
+
+Use the compatibility release if any computer uses Windows 10. This version also works on Windows 11:
+
+[Download GT4 Multiplayer v0.18.30 for Windows 10 and 11](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30-win10-win11)
+
+The Windows 10 and 11 edition keeps the confirmed DNAS server, certificates, backend, emulator runtime, packet bridge, DNS mappings, lobby code and race code unchanged. Only the 64 bit Windows version checks and related documentation were changed.
+
+Each release includes its own installer package. The separate source archive is only needed if you want to inspect or build the project yourself.
 
 ## Install the game launcher
 
 1. Right click the downloaded ZIP and select Extract All
-2. Open the extracted folder named gtbos-public-stage
+2. Open the extracted release folder
 3. Keep **Gran Turismo Bulgaria Open Source Setup.exe** beside the **Payload** folder
 4. Run **Gran Turismo Bulgaria Open Source Setup.exe**
 5. Select your own Gran Turismo 4 USA Online Beta ISO when asked
@@ -184,12 +196,19 @@ You can also press ESC in-game to bring up the PCSX2 Menu and then go to setting
 
 ## Verify the downloads
 
-Release v0.18.30 has these SHA256 checksums:
+### Windows 11 only release
 
 | File | SHA256 |
 | --- | --- |
 | Installer package | `86aaa6e67b73fb3e82f507edcb3f730d5bb57122723545b7487fefd2084bcc42` |
 | Source package | `9a3b64358b4c595ed0c8b2e8199fb34b806675b465d31e736bc114f6c9efb6a6` |
+
+### Windows 10 and Windows 11 release
+
+| File | SHA256 |
+| --- | --- |
+| Installer package | `895316278716cb631b1e475e7baf2be212db4cb92e2eb31a87ed426f69164eaf` |
+| Source package | `c841769acd89169cc025776ec15c3a601af13126a7743d7941a36643a9c8cf72` |
 
 GitHub also displays these digests beside the release assets.
 
