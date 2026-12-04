@@ -35,13 +35,13 @@ Choose the version that matches the computers you will use. Every player in the 
 
 Use the original confirmed release if every computer uses Windows 11:
 
-[Download GT4 Multiplayer v0.18.30 for Windows 11](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30)
+[Download the Windows 11 installer ZIP](https://github.com/grapefi/gt4-multiplayer/releases/download/v0.18.30/Gran.Turismo.Bulgaria.Open.Source.Online.Beta.v0.18.30.zip)
 
 ### Windows 10 and Windows 11
 
 Use the compatibility release if any computer uses Windows 10. This version also works on Windows 11:
 
-[Download GT4 Multiplayer v0.18.30 for Windows 10 and 11](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30-win10-win11)
+[Download the Windows 10 and Windows 11 installer ZIP](https://github.com/grapefi/gt4-multiplayer/releases/download/v0.18.30-win10-win11/Gran.Turismo.Bulgaria.Open.Source.Online.Beta.v0.18.30.Windows.10.and.11.zip)
 
 The Windows 10 and 11 edition keeps the confirmed DNAS server, certificates, backend, emulator runtime, packet bridge, DNS mappings, lobby code and race code unchanged. Only the 64 bit Windows version checks and related documentation were changed.
 
