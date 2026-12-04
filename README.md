@@ -27,25 +27,25 @@ Use the original ISO. The installer automatically makes and patches its own copy
 
 For two computers on the same trusted home router you can use Local Router LAN and do not need ZeroTier.
 
-## Download
+## Download GTBulgaria Launcher
 
 Choose the version that matches the computers you will use. Every player in the same session must install the same version.
 
-### Windows 11 only
+### GTBulgaria Windows 11 only
 
 Use the original confirmed release if every computer uses Windows 11:
 
 [Download the Windows 11 installer ZIP](https://github.com/grapefi/gt4-multiplayer/releases/download/v0.18.30/Gran.Turismo.Bulgaria.Open.Source.Online.Beta.v0.18.30.zip)
 
-[View the Windows 11 release and download its source code](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30)
+[View the Windows 11 only release](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30)
 
-### Windows 10 and Windows 11
+### GTBulgaria Windows 10 & Windows 11
 
 Use the compatibility release if any computer uses Windows 10. This version also works on Windows 11:
 
 [Download the Windows 10 and Windows 11 installer ZIP](https://github.com/grapefi/gt4-multiplayer/releases/download/v0.18.30-win10-win11/Gran.Turismo.Bulgaria.Open.Source.Online.Beta.v0.18.30.Windows.10.and.11.zip)
 
-[View the Windows 10 and Windows 11 release and download its source code](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30-win10-win11)
+[View the Windows 10 & Windows 11 release](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30-win10-win11)
 
 The Windows 10 and 11 edition keeps the confirmed DNAS server, certificates, backend, emulator runtime, packet bridge, DNS mappings, lobby code and race code unchanged. Only the 64 bit Windows version checks and related documentation were changed.
 
