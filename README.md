@@ -39,7 +39,7 @@ Use the original confirmed release if every computer uses Windows 11:
 
 -
 
-[Win11 only release](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30)
+[View Win11 only release files](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30)
 
 ### GTBulgaria Windows 10 & Windows 11
 
@@ -49,7 +49,7 @@ Use the compatibility release if any computer uses Windows 10. This version also
 
 -
 
-[Win10/11 Release](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30-win10-win11)
+[View Win10/11 Release files](https://github.com/grapefi/gt4-multiplayer/releases/tag/v0.18.30-win10-win11)
 
 The Windows 10 and 11 edition keeps the confirmed DNAS server, certificates, backend, emulator runtime, packet bridge, DNS mappings, lobby code and race code unchanged. Only the 64 bit Windows version checks and related documentation were changed.
 
