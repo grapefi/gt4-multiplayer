@@ -1,6 +1,6 @@
 # GT4 Multiplayer (Gran Turismo 4 Online)
 
-GT4 Multiplayer is a Windows launcher and local server package for the Gran Turismo 4 USA Online Beta. It makes the original online menus & game usable again through either a private ZeroTier network or a trusted local router.
+Gran Turismo Bulgaria Launcher is a Windows launcher and local server package for the Gran Turismo 4 USA Online Beta. It makes the original online menus & game usable again through either a private ZeroTier network or a trusted local router.
 
 This project includes the launcher, PCSX2, the compatible local online services, the installer, and the source code. It does not include Gran Turismo 4, a PlayStation 2 BIOS, memory cards, accounts, saves.etc
 
@@ -17,7 +17,7 @@ Youtube Setup Tutorial: https://youtu.be/JQSqEvV6HB0?si=7U-J7D5RhuWAAZod
 3. Your own PlayStation 2 BIOS BIN file
 4. A controller connected before starting the game
 5. ZeroTier installed on every computer for play across different internet connections
-6. The same GT4 Multiplayer release on every computer
+6. The same GTBulgaria launcher release on every computer
 
 You need your own copy of Gran Turismo 4 USA Online Public Beta ISO:
 - Disc ID: SCUS-97436
